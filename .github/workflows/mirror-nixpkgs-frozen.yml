@@ -18,7 +18,7 @@ jobs:
           set -euo pipefail
           : "${NIX_BRANCH_TOKEN:?Set the NIX_BRANCH_TOKEN repository secret.}"
 
-          for branch in nixos-26.05 nixos-unstable; do
+          for branch in nixos-26.11 nixos-unstable; do
             archive="$(mktemp)"
             checkout="$(mktemp -d)"
 
